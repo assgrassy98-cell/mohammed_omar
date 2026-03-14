@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- This tells the browser what character set the page uses -->
+<meta charset="UTF-8">
+
+<!-- Title that appears in the browser tab -->
+<title>Loving Homes - Facilities</title>
+
+<style>
+
+/* Main page styling */
+body{
+background-color: rgb(19, 161, 19); /* green background */
+font-family:"Times New Roman"; /* font used on the page */
+margin:0; /* removes default spacing */
+padding:0;
+line-height:1.6; /* spacing between lines of text */
+}
+
+/* Navigation bar container */
+nav{
+text-align:center; /* centers the navigation links */
+margin:20px 0;
+}
+
+/* Navigation links styling */
+nav a{
+margin:0 15px; /* space between links */
+text-decoration:none; /* removes underline */
+color:black;
+font-size:18px;
+}
+
+/* Container for each facility section */
+.facility{
+display:flex; /* puts text and image next to each other */
+justify-content:space-between; /* spreads items across the row */
+margin:40px;
+flex-wrap:wrap; /* allows layout to wrap on smaller screens */
+}
+
+/* Text section inside each facility */
+.text-block{
+max-width:50%; /* text takes about half the space */
+margin:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navigation menu for the website -->
+<nav>
+<a href="index.html" data-i18n="nav_home">Home</a>
+<a href="facilities.html" data-i18n="nav_facilities">Facilities</a>
+<a href="packages.html" data-i18n="nav_packages">Packages</a>
+<a href="reservations.html">Reservations</a>
+<a href="settings.html" data-i18n="nav_settings">Settings</a>
+<a href="contact us.html" data-i18n="nav_contact">Contact Us</a>
+</nav>
+
+<!-- Grooming Spa / Heated and Cool Rooms -->
+<div class="facility">
+
+<div class="text-block">
+
+<h3 data-i18n="facilities_indoor_title">Indoor Rooms</h3>
+
+<ul>
+<li data-i18n="facilities_indoor_1">Rooms with heating and cooling under the floor</li>
+<li data-i18n="facilities_indoor_2">TV in each room</li>
+<li data-i18n="facilities_indoor_3">24-hour veterinary services available</li>
+</ul>
+
+</div>
+
+<!-- Image of the indoor room -->
+<img style="width:320px; height:auto;" src="images/facilities/dog trimming.jpg" alt="Indoor Room">
+
+</div>
+
+
+<!-- Forest Walks / Safe Outdoor Areas -->
+<div class="facility">
+
+<div class="text-block">
+
+<h3 data-i18n="facilities_outdoor_title">Outdoor Areas</h3>
+
+<ul>
+<li data-i18n="facilities_outdoor_1">Safe outdoor meadows</li>
+<li data-i18n="facilities_outdoor_2">Pick-up and drop-off service "to and from the place"</li>
+</ul>
+
+</div>
+
+<!-- Image of outdoor walk -->
+<img style="width:320px; height:auto;" src="images/facilities/dog walking in forest.jpg" alt="Outdoor Area">
+
+</div>
+
+
+<!-- Private Grass Area / Play Spaces -->
+<div class="facility">
+
+<div class="text-block">
+
+<h3 data-i18n="facilities_play_title">Play Areas</h3>
+
+<ul>
+<li data-i18n="facilities_play_1">Indoor playpen</li>
+<li data-i18n="facilities_play_2">Private grass area</li>
+</ul>
+
+</div>
+
+<!-- Image of play area -->
+<img style="width:320px; height:auto;" src="images/facilities/green grass private area.jpg" alt="Play Area">
+
+</div>
+
+<!-- JavaScript file used for settings (like language switching) -->
+<script src="settings-complete.js"></script>
+
+</body>
+</html>

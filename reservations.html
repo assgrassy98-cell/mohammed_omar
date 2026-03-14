@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- character set -->
+<meta charset="UTF-8">
+
+<!-- page title -->
+<title>Loving Homes - Reservations</title>
+
+<style>
+
+/* main page style */
+body{
+font-family:"Times New Roman";
+margin:0;
+padding:0;
+background-color:rgb(19,161,19);
+}
+
+/* navigation bar */
+nav{
+text-align:center;
+margin:20px 0;
+}
+
+/* navigation links */
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:black;
+font-size:18px;
+}
+
+/* reservation form container */
+.reservation-box{
+width:500px;
+margin:40px auto;
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+/* form inputs */
+input, select{
+width:100%;
+padding:8px;
+margin:10px 0;
+}
+
+/* button style */
+button{
+padding:10px;
+background:green;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- navigation menu -->
+<nav>
+<a href="index.html" data-i18n="nav_home">Home</a>
+<a href="facilities.html" data-i18n="nav_facilities">Facilities</a>
+<a href="packages.html" data-i18n="nav_packages">Packages</a>
+<a href="reservations.html" data-i18n="nav_reservations">Reservations</a>
+<a href="settings.html" data-i18n="nav_settings">Settings</a>
+<a href="contact us.html" data-i18n="nav_contact">Contact Us</a>
+</nav>
+
+
+<!-- reservation form -->
+<div class="reservation-box">
+
+<h2>Make a Reservation</h2>
+
+<form>
+
+<!-- owner name -->
+<label>Owner Name</label>
+<input type="text" placeholder="Enter your name">
+
+<!-- dog name -->
+<label>Dog Name</label>
+<input type="text" placeholder="Enter dog name">
+
+<!-- phone -->
+<label>Phone Number</label>
+<input type="text" placeholder="Enter phone number">
+
+<!-- choose package -->
+<label>Choose Package</label>
+<select>
+
+<option>Day Package</option>
+<option>Classic Package</option>
+<option>Premium Package</option>
+<option>Custom Package</option>
+
+</select>
+
+<!-- number of days -->
+<label>Number of Days</label>
+<input type="number" min="1" max="30">
+
+<!-- start date -->
+<label>Start Date</label>
+<input type="date">
+
+<!-- submit -->
+<button type="submit">Reserve Now</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
